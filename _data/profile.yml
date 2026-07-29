@@ -3,7 +3,8 @@ secondary_name: ""
 navbar_name: "Yiran Qin"
 
 positions:
-- name: Director of Data and Algorithm, <a href="https://research.neoteai.com/" target="_blank">NeoteAI</a>
+- logo: /assets/images/badges/neoteai.png
+  name: Director of Data and Algorithm, <a href="https://research.neoteai.com/" target="_blank">NeoteAI</a>
 - logo: /assets/images/badges/cuhk.png
   name: Ph.D. Candidate, CUHK-Shenzhen
 
@@ -22,7 +23,7 @@ linkedin: yiran-qin-b508871b2
 short_bio_text_justify: false
 short_bio: >-
   <p>
-  Hi, I'm Yiran. I am the <b>Director of Data and Algorithm at <a href="https://research.neoteai.com/" target="_blank">NeoteAI</a></b>, where I lead the scaling of embodied data and embodied foundation models. I am also a Ph.D. candidate at The Chinese University of Hong Kong, Shenzhen, advised by Prof. <a href="http://zhangruimao.site/" target="_blank">Ruimao Zhang</a>.
+  Hi, I'm Yiran. I am the <b>Director of Data and Algorithm at <a href="https://research.neoteai.com/" target="_blank">NeoteAI</a></b>, where I lead the scaling of embodied data and embodied foundation models. I am also a Ph.D. candidate at The Chinese University of Hong Kong, Shenzhen, advised by Prof. <a href="http://zhangruimao.site/" target="_blank">Ruimao Zhang</a>, and I am graduating this year. During my Ph.D., I was a visiting Ph.D. student at <a href="https://torrvision.com/" target="_blank">TVG</a>, University of Oxford, advised by Prof. <a href="https://www.robots.ox.ac.uk/~phst/" target="_blank">Philip Torr</a>. I also worked as a research intern at Shanghai AI Laboratory, advised by Prof. <a href="http://leibai.site/" target="_blank">Lei Bai</a>. I have had the honor of collaborating with Prof. <a href="https://xh-liu.github.io/" target="_blank">Xihui Liu</a>, Dr. <a href="https://xinntao.github.io/" target="_blank">Xintao Wang</a>, and my friend <a href="https://yujiwen.github.io/" target="_blank">Jiwen Yu</a>.
   </p>
 
   <p>
@@ -72,12 +73,13 @@ education:
 
 experience:
 - name: NeoteAI
+  logo: /assets/images/badges/neoteai.png
   position: Director of Data and Algorithm
-  date: Present
+  date: Jan. 2026 - present
 - name: Shanghai AI Laboratory
   logo: /assets/images/badges/shanghailab.png
   position: Research Intern, advised by Dr. Lei Bai
-  date: Apr. 2025 - present
+  date: Apr. 2025 - Jan. 2026
 - name: Kuaishou Kling
   logo: /assets/images/badges/kuaishou.png
   position: Research Intern, advised by Dr. Xintao Wang

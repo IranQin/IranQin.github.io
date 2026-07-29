@@ -31,3 +31,7 @@ gem "wdm", "~> 0.2" if Gem.win_platform?
 
 gem "webrick", "~> 1.7"
 gem "kramdown-parser-gfm"
+
+# Required by Jekyll 3's safe_yaml dependency on Ruby 3.4+.
+gem "base64"
+gem "bigdecimal"
