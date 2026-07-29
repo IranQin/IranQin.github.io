@@ -3,12 +3,9 @@ secondary_name: ""
 navbar_name: "Yiran Qin"
 
 positions:
-- logo: /assets/images/badges/cuhk.png  # Logo is optional
-  name: CUHK-Shenzhen
-- logo: /assets/images/badges/oxford.png  # Logo is optional
-  name: Oxford University
-- logo: /assets/images/badges/shanghailab.png
-  name: Shanghai AI Laboratory
+- name: Director of Data and Algorithm, <a href="https://research.neoteai.com/" target="_blank">NeoteAI</a>
+- logo: /assets/images/badges/cuhk.png
+  name: Ph.D. Candidate, CUHK-Shenzhen
 
 
 email: "yiranqin@link.cuhk.edu.cn"
@@ -25,25 +22,19 @@ linkedin: yiran-qin-b508871b2
 short_bio_text_justify: false
 short_bio: >-
   <p>
-  Hi, I'm Yiran, a forth-year Ph.D. student at The Chinese University of Hong Kong, Shenzhen, advised by Prof. <a href="http://zhangruimao.site/" target="_blank">Ruimao Zhang</a>. 
-  Currently, I am a visiting Ph.D. student at <a href="https://torrvision.com/" target="_blank">TVG</a> in Oxford University, advised by Prof. <a href="https://www.robots.ox.ac.uk/~phst/" target="_blank">Philip Torr</a>. 
-  I also work as a research intern at Shanghai AI Laboratory, advised  Prof. <a href="http://leibai.site/" target="_blank">Lei Bai</a>.  
-  I am honored to collaborate with Prof. <a href="https://xh-liu.github.io/" target="_blank">Xihui Liu</a>, Dr. <a href="https://xinntao.github.io/" target="_blank">Xintao Wang</a> and my friend <a href="https://yujiwen.github.io/" target="_blank">Jiwen Yu</a>.
+  Hi, I'm Yiran. I am the <b>Director of Data and Algorithm at <a href="https://research.neoteai.com/" target="_blank">NeoteAI</a></b>, where I lead the scaling of embodied data and embodied foundation models. I am also a Ph.D. candidate at The Chinese University of Hong Kong, Shenzhen, advised by Prof. <a href="http://zhangruimao.site/" target="_blank">Ruimao Zhang</a>.
   </p>
 
   <p>
-  Conference Reviewer for ICLR (2025), CVPR (2024, 2025), ICCV (2025), NeurIPS (2025), ICML(2025), CORL(2025), ICRA(2024,2025), IROS(2025), WACV (2025). Workshop Challenge Organizer for <a href="https://icml-mfm-eai.github.io/" target="_blank">MFM-EAI</a> in ICML 2024.
+  My current research focuses on scaling embodied intelligence through <b>egocentric data, UMI data, and robot teleoperation data</b>. At NeoteAI, I led the team in building a large-scale, tactile-enabled embodied data infrastructure from the ground up. The platform spans five robot embodiments and our tactile handheld <a href="https://research.neoteai.com/n0-foundation/" target="_blank">N<sub>0</sub>-TacUMI</a>, with synchronized vision, touch, pose, robot state, and action signals.
   </p>
 
+  <p>
+  We subsequently built data cleaning, quality-control, and hierarchical annotation pipelines tailored to foundation-model training. Using more than <b>30,000 hours of self-collected data</b>, we pretrained the <a href="https://research.neoteai.com/" target="_blank">N<sub>0</sub> series</a>, covering infrastructure, datasets, benchmarks, and tactile-native foundation models. I serve as the technical lead for this series.
+  </p>
 
   <p>
-  My goal is to address real-world problems by translating cutting-edge research into practical solutions:
-  <ul>
-    <li><b>Robot Manipulation, Navigation and Collaborative Simulation</b> (Imitation Learning, Reinforcement Learning)</li>
-    <li><b>Building Real-World Embodied Society with Agents</b> (Spatio-temporal Intelligence, Robotic Planning)</li>
-    <li><b>Video generation models as World Simulators</b> (Physics-compliance, Memory Consistency)</li>
-  </ul>
-  <b>I am always open to academic and industrial collaborations, if you share the vision, please do not hesitate to contact me!</b>
+  I am excited to work with people who share the ambition to scale embodied intelligence and turn exploratory ideas into real systems. Please feel free to reach out if this vision resonates with you.
   </p>
 
 
@@ -80,6 +71,9 @@ education:
   date: Sep. 2017 - Jul. 2021
 
 experience:
+- name: NeoteAI
+  position: Director of Data and Algorithm
+  date: Present
 - name: Shanghai AI Laboratory
   logo: /assets/images/badges/shanghailab.png
   position: Research Intern, advised by Dr. Lei Bai
