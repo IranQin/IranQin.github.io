@@ -3,13 +3,11 @@ secondary_name: ""
 navbar_name: "Yiran Qin"
 
 positions:
-- logo: /assets/images/badges/neoteai.png
-  name: Director of Data and Algorithm, <a href="https://research.neoteai.com/" target="_blank">NeoteAI</a>
-- logo: /assets/images/badges/cuhk.png
-  name: Ph.D. Candidate, CUHK-Shenzhen
+- logo: /assets/images/badges/xiaomi.png
+  name: Staff Research Scientist, Xiaomi Robotics
 
 
-email: "yiranqin@link.cuhk.edu.cn"
+email: "qinyiran@xiaomi.com"
 # cv_link: link-to-your-cv-file
 # gscholar: xFmQpf4AAAAJ  # This is an example, replace it with your own Google Scholar ID
 github: IranQin
@@ -23,19 +21,15 @@ linkedin: yiran-qin-b508871b2
 short_bio_text_justify: false
 short_bio: >-
   <p>
-  Hi, I'm Yiran. I am the <b>Director of Data and Algorithm at <a href="https://research.neoteai.com/" target="_blank">NeoteAI</a></b>, where I lead the scaling of embodied data and embodied foundation models. I am also a Ph.D. candidate at The Chinese University of Hong Kong, Shenzhen, advised by Prof. <a href="http://zhangruimao.site/" target="_blank">Ruimao Zhang</a>, and I am graduating this year. During my Ph.D., I was a visiting Ph.D. student at <a href="https://torrvision.com/" target="_blank">TVG</a>, University of Oxford, advised by Prof. <a href="https://www.robots.ox.ac.uk/~phst/" target="_blank">Philip Torr</a>. I also worked as a research intern at Shanghai AI Laboratory, advised by Prof. <a href="http://leibai.site/" target="_blank">Lei Bai</a>. I have had the honor of collaborating with Prof. <a href="https://xh-liu.github.io/" target="_blank">Xihui Liu</a>, Dr. <a href="https://xinntao.github.io/" target="_blank">Xintao Wang</a>, and my friend <a href="https://yujiwen.github.io/" target="_blank">Jiwen Yu</a>.
+  Hi, I'm Yiran. I am a <b>Staff Research Scientist at Xiaomi Robotics</b>, where I lead research on <b>closed-loop evaluation and self-evolving embodied intelligence</b>. My research focuses on developing scalable agentic policies, evaluation frameworks, autonomous improvement mechanisms, and data-driven approaches for next-generation robotic systems.
   </p>
 
   <p>
-  My current research focuses on scaling embodied intelligence through <b>egocentric data, UMI data, and robot teleoperation data</b>. At NeoteAI, I led the team in building a large-scale, tactile-enabled embodied data infrastructure from the ground up. The platform spans five robot embodiments and our tactile handheld <a href="https://research.neoteai.com/n0-foundation/" target="_blank">N<sub>0</sub>-TacUMI</a>, with synchronized vision, touch, pose, robot state, and action signals.
+  <b style="color: #d9534f;">I am hiring research interns at Xiaomi Robotics!</b> I am excited to work with people who share the ambition to scale embodied intelligence and turn exploratory ideas into real systems. If you are interested in embodied agents, closed-loop evaluation, or self-evolving robot learning, please feel free to email me with your CV.
   </p>
 
-  <p>
-  We subsequently built data cleaning, quality-control, and hierarchical annotation pipelines tailored to foundation-model training. Using more than <b>30,000 hours of self-collected data</b>, we pretrained the <a href="https://research.neoteai.com/" target="_blank">N<sub>0</sub> series</a>, covering infrastructure, datasets, benchmarks, and tactile-native foundation models. I serve as the technical lead for this series.
-  </p>
-
-  <p>
-  I am excited to work with people who share the ambition to scale embodied intelligence and turn exploratory ideas into real systems. Please feel free to reach out if this vision resonates with you.
+  <p class="small text-muted">
+  <b>Previously</b>, I was the Director of Data and Algorithm at <a href="https://research.neoteai.com/" target="_blank">NeoteAI</a>, where I built a large-scale, tactile-enabled embodied data infrastructure spanning five robot embodiments and the tactile handheld <a href="https://research.neoteai.com/n0-foundation/" target="_blank">N<sub>0</sub>-TacUMI</a>, and served as technical lead of the <a href="https://research.neoteai.com/" target="_blank">N<sub>0</sub> series</a> of tactile-native foundation models pretrained on more than 30,000 hours of self-collected data. I received my Ph.D. from The Chinese University of Hong Kong, Shenzhen in July 2026, advised by Prof. <a href="http://zhangruimao.site/" target="_blank">Ruimao Zhang</a>, and was a visiting researcher at <a href="https://torrvision.com/" target="_blank">TVG</a>, University of Oxford, advised by Prof. <a href="https://www.robots.ox.ac.uk/~phst/" target="_blank">Philip Torr</a>. I also interned at Shanghai AI Laboratory, Kuaishou Kling, and NIO, and have had the honor of collaborating with Prof. <a href="http://leibai.site/" target="_blank">Lei Bai</a>, Prof. <a href="https://xh-liu.github.io/" target="_blank">Xihui Liu</a>, Dr. <a href="https://xinntao.github.io/" target="_blank">Xintao Wang</a>, and my friend <a href="https://yujiwen.github.io/" target="_blank">Jiwen Yu</a>.
   </p>
 
 
@@ -54,17 +48,17 @@ portrait_url: /assets/images/photos/yirnaqin_photo.jpg
 #   Photo by Manja Vitolic on Unsplash (this caption is optional, comment it out to disable).
 
 education:
-- name: Oxford University
+- name: TVG, Oxford University
   logo: /assets/images/badges/oxford_big.png
-  position: Visiting Ph.D. Student, advised by Prof. Philip Torr
-  date: Jun. 2025 - present
+  position: Visiting Researcher
+  date: Jul. 2025 - Aug. 2026
 - name: The Chinese University of Hong Kong, Shenzhen
   logo: /assets/images/badges/cuhk_big.png
-  position: Ph.D. Student, advised by Prof. Ruimao Zhang
-  date: Sep. 2021 - present
+  position: Ph.D.
+  date: Sep. 2021 - Jul. 2026
 - name: The University of Hong Kong
   logo: /assets/images/badges/hku_big.png
-  position: Visiting Ph.D. Student, advised by Prof. Xihui Liu
+  position: Visiting Ph.D. Student
   date: Mar. 2024 - Jul. 2025
 - name: Shandong University
   logo: /assets/images/badges/sdu.jpg
@@ -72,10 +66,14 @@ education:
   date: Sep. 2017 - Jul. 2021
 
 experience:
+- name: Xiaomi Robotics
+  logo: /assets/images/badges/xiaomi.png
+  position: Staff Research Scientist
+  date: Sep. 2026 - present
 - name: NeoteAI
   logo: /assets/images/badges/neoteai.png
   position: Director of Data and Algorithm
-  date: Jan. 2026 - present
+  date: Jan. 2026 - Aug. 2026
 - name: Shanghai AI Laboratory
   logo: /assets/images/badges/shanghailab.png
   position: Research Intern, advised by Dr. Lei Bai
