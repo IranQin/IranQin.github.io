@@ -21,7 +21,7 @@ linkedin: yiran-qin-b508871b2
 short_bio_text_justify: false
 short_bio: >-
   <p>
-  Hi, I'm Yiran. I am a <b>Staff Research Scientist at Xiaomi Robotics</b>. I built an efficient <b>closed-loop evaluation system</b> for embodied agents. I am now leading an effort to build Xiaomi Robotics' <b>simulation infrastructure</b> and working on <b>pretraining and post-training for VLA and RUA</b>. Our <b>Mibot-RUA</b> placed <b>first on the RoboDojo Agent Track leaderboard</b> before the November 14 rule change.
+  Hi, I'm Yiran. I am a <b>Staff Research Scientist at Xiaomi Robotics</b>. I built an efficient <b>closed-loop evaluation system</b> for embodied agents. I am now leading an effort to build Xiaomi Robotics' <b>simulation infrastructure</b> and working on <b>pretraining and post-training for VLA and RUA</b>. Our <b><a href="https://github.com/ffanyt/Mibot-RUA-Preview" target="_blank">Mibot-RUA</a></b> placed <b>first on the RoboDojo Agent Track leaderboard</b> before the November 14 rule change.
   </p>
 
   <p>

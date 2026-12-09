@@ -1,5 +1,5 @@
 ---
-title: "Xiaomi Mibot-RUA: A Harness for In-Loop Self-Improving Embodied Agents"
+title: "Mibot-RUA: A Harness for In-Loop Self-Improving Embodied Agents"
 date: 2026-12-01 00:00:00 +0800
 selected: true
 pub: "Open Source"
