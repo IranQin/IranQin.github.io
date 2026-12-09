@@ -1,4 +1,95 @@
 @charset "utf-8";
+
+:root {
+    --mi-orange: #ff6900;
+    --mi-orange-text: #a64100;
+    --mi-orange-dark: #833300;
+    --mi-tint: #fff0e5;
+    --mi-background: #fff8f3;
+    --mi-line: #eedbcf;
+    --mi-ink: #292321;
+    --mi-muted: #6b5b53;
+    --mi-shadow: 0 0.25rem 1.1rem rgba(92, 46, 21, 0.08);
+}
+
+body.bg-light {
+    background-color: var(--mi-background) !important;
+    color: var(--mi-ink);
+}
+
+a {
+    color: var(--mi-orange-text);
+}
+
+a:hover {
+    color: var(--mi-orange-dark);
+}
+
+:focus-visible {
+    outline: 2px solid var(--mi-orange-text);
+    outline-offset: 3px;
+}
+
+::selection {
+    background-color: var(--mi-tint);
+    color: var(--mi-orange-dark);
+}
+
+.text-muted {
+    color: var(--mi-muted) !important;
+}
+
+.border-gray,
+.border-top,
+.border-bottom {
+    border-color: var(--mi-line) !important;
+}
+
+.shadow-sm {
+    box-shadow: var(--mi-shadow) !important;
+}
+
+h6 > .fas,
+.text-recruiting {
+    color: var(--mi-orange-text);
+}
+
+.text-recruiting {
+    background-color: var(--mi-tint);
+    border-radius: 0.3rem;
+    padding: 0.08em 0.3em;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+}
+
+.btn-primary {
+    color: var(--mi-ink);
+    background-color: var(--mi-orange);
+    border-color: var(--mi-orange);
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:not(:disabled):not(.disabled):active,
+.nav-pills .nav-link.active {
+    color: #fff;
+    background-color: var(--mi-orange-text);
+    border-color: var(--mi-orange-text);
+}
+
+.btn-primary:focus,
+.btn-primary:not(:disabled):not(.disabled):active:focus {
+    box-shadow: 0 0 0 0.2rem rgba(166, 65, 0, 0.25);
+}
+
+.nav-pills .nav-link:not(.active):hover {
+    background-color: var(--mi-tint);
+}
+
+.modal-header,
+.modal-footer {
+    border-color: var(--mi-line);
+}
 body {
     font-family: "Lato", sans-serif;
     font-weight: 400;
@@ -42,8 +133,33 @@ h1, h2, h3, h4, h5, h6,
     font-weight: 400;
 }
 
-.navbar {
-    opacity: 0.95;
+.navbar.bg-light {
+    background-color: #fff !important;
+    border-top: 3px solid var(--mi-orange);
+    border-bottom: 1px solid var(--mi-line);
+}
+
+.navbar-light .navbar-brand {
+    color: var(--mi-ink);
+}
+
+.navbar-light .navbar-nav .nav-link {
+    color: var(--mi-muted);
+    border-radius: 0.4rem;
+    padding-inline: 0.7rem;
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link:focus,
+.navbar-light .navbar-nav .active > .nav-link,
+.navbar-light .navbar-nav .nav-link.active {
+    color: var(--mi-orange-dark);
+    background-color: var(--mi-tint);
+}
+
+.navbar-light .navbar-toggler {
+    color: var(--mi-orange-text);
+    border-color: var(--mi-line);
 }
 
 .inline-badge {
