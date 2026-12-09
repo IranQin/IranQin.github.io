@@ -21,11 +21,11 @@ linkedin: yiran-qin-b508871b2
 short_bio_text_justify: false
 short_bio: >-
   <p>
-  Hi, I'm Yiran. I am a <b>Staff Research Scientist at Xiaomi Robotics</b>, where I lead research on <b>closed-loop evaluation and self-evolving embodied intelligence</b>. My research focuses on developing scalable agentic policies, evaluation frameworks, autonomous improvement mechanisms, and data-driven approaches for next-generation robotic systems.
+  Hi, I'm Yiran. I am a <b>Staff Research Scientist at Xiaomi Robotics</b>. I built an efficient <b>closed-loop evaluation system</b> for embodied agents. I am now building Xiaomi Robotics' <b>simulation infrastructure</b> and working on <b>pretraining and post-training for VLA and RUA</b>.
   </p>
 
   <p>
-  <b style="color: #d9534f;">I am hiring research interns at Xiaomi Robotics!</b> I am excited to work with people who share the ambition to scale embodied intelligence and turn exploratory ideas into real systems. If you are interested in embodied agents, closed-loop evaluation, or self-evolving robot learning, please feel free to email me with your CV.
+  <b style="color: #d9534f;">I am hiring research interns at Xiaomi Robotics!</b> I am looking for candidates with hands-on experience in <b>agent development and robotics simulation</b>. If you are interested, please email me with your CV.
   </p>
 
   <p class="small text-muted">
